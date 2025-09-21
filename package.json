@@ -1,0 +1,20 @@
+{
+  "name": "sierpinski",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EamonNerbonne/sierpinski.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/EamonNerbonne/sierpinski/issues"
+  },
+  "homepage": "https://github.com/EamonNerbonne/sierpinski#readme"
+}
